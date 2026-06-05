@@ -1,0 +1,1520 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ram & Sita Wedding</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet">
+<style>
+body {
+  margin: 0;
+  font-family: 'Cormorant Garamond', serif;
+  background: #FFF5E1;
+  color: #5a3e1b;
+}
+
+h1, h2, h3 {
+  font-family: 'Cormorant Garamond', serif;
+  letter-spacing: 1px;
+}
+
+.muhurtham-content h2,
+.muhurtham-content p {
+  margin: 0;
+  padding: 0;
+}
+
+p, span {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.hero-text h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 3.5rem;
+  letter-spacing: 2px;
+  color: #8B0000;
+}
+
+.hero-text p {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+/* COMMON */
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+
+
+h1, h2 {
+  color: #8B0000;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: url("assests/desktopbackground1.png") no-repeat center center;
+  background-size: cover;
+
+  position: relative;
+}
+
+/* 📱 Mobile Background */
+@media (max-width: 768px) {
+  .hero {
+    background: url("assests/mobilebackground1.png") no-repeat center center;
+    background-size: cover;
+  }
+}
+
+.hero::before {
+  display: none;
+}
+
+
+.hero img {
+  width: 120px;
+  margin-bottom: 20px;
+}
+
+/* DATE SECTION */
+.date-box {
+  background: #fff;
+  padding: 30px;
+  border: 2px solid gold;
+  border-radius: 15px;
+  max-width: 400px;
+  margin: auto;
+}
+
+
+
+.countdown {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* EVENTS */
+.events {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #D4AF37;
+}
+
+/* VENUE */
+.venue {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+
+.venue img {
+  width: 300px;
+  border-radius: 10px;
+}
+
+.venue-text {
+  max-width: 400px;
+  margin-left: 20px;
+}
+
+/* GALLERY */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+  background: #8B0000;
+  color: white;
+  padding: 20px;
+}
+
+.hero {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.hero-text h1 {
+  font-size: 2.1rem;
+}
+
+.hero-text p {
+  font-size: 1rem;
+}
+
+.hero {
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 245, 225, 0.6); /* soft overlay */
+}
+
+.hero {
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+
+  background: url("assests/desktopbackground1.png") no-repeat center center;
+  background-size: cover;
+}
+
+/* Mobile background */
+@media (max-width: 768px) {
+  .hero {
+    background: url("assests/mobilebackground1.png") no-repeat center center;
+    background-size: cover;
+  }
+}
+
+/* COMMON LAYER STYLE */
+.layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;   /* 🔥 CHANGE HERE */
+  pointer-events: none;
+  
+}
+/* Individual layers */
+.layer1 {
+  bottom: 0;
+  z-index: 1;
+}
+
+.layer2 {
+  bottom: 0;
+  z-index: 2;
+}
+
+.layer3 {
+  bottom: 0;
+  z-index: 3;
+}
+
+/* TEXT ABOVE ALL */
+.hero-text {
+  position: absolute;
+  top: 62%;
+  width: 100%;
+  text-align: center;
+  z-index: 5;
+}
+
+
+.layer {
+  position: absolute;
+  inset: 0;
+  background-size: cover;      /* 🔥 SAME as background */
+  background-position: center; /* 🔥 SAME as background */
+  background-repeat: no-repeat;
+}
+
+/* assign images */
+.layer1 {
+  background-image: url("assests/bananaleaves.png");
+  z-index: 1;
+}
+
+.layer2 {
+  background-image: url("assests/nameflowers1.png");
+  z-index: 2;
+}
+
+.layer3 {
+  background-image: url("assests/godimage1.png");
+  z-index: 3;
+}
+
+.layer4 {
+  background-image: url("assests/nameflowers1.png");
+  z-index: 4;
+}
+
+/* INITIAL STATE */
+.layer {
+  transform: translateY(80px) scale(1.05);
+  opacity: 0;
+  transition: transform 1.8s ease-out, opacity 1.5s ease-out;
+}
+
+/* ACTIVE STATE */
+.hero.loaded .layer {
+  transform: translateY(0) scale(1);
+  opacity: 1;
+}
+
+/* TEXT ANIMATION */
+.hero-text {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 1.5s ease-out;
+}
+
+.hero.loaded .hero-text {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.layer {
+  will-change: transform;
+}
+
+
+.muhurtham {
+  padding: 0;  /* ✅ remove side padding */
+
+  background-size: cover;
+
+  height: 100vh;
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.muhurtham {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;   /* 🔥 move content to top */
+}
+
+.m-layer2 {
+  will-change: transform;
+}
+
+/* COMMON LAYER */
+.m-layer {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
+
+/* Individual layers */
+.m-layer1 {
+  background-image: url("assests/background2.png");
+  z-index: 1;
+}
+
+/* GOD IMAGE → BOTTOM */
+.m-layer2 {
+    margin-top: 55%;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background: url("assests/godimage2.png") no-repeat center 120%;
+  background-size: contain;
+
+  z-index: 2;
+}
+
+/* BANANA LEAVES → ABOVE GOD */
+.m-layer3 {
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background: url("assests/bananaleaves.png") no-repeat center bottom;
+  background-size: contain;
+
+  z-index: 3;
+}
+
+/* Content above all */
+.muhurtham-content {
+  position: relative;
+  z-index: 5;
+  text-align: center;
+  padding: 120px;
+  margin-top: 80px;
+    gap: 6px; 
+}
+
+
+.muhurtham h2 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+
+
+
+/* 🌟 PREMIUM MUHURTHAM TEXT */
+
+.muhurtham-content {
+  margin-top: 120px;
+  padding: 0px;
+  text-align: center;
+}
+
+/* Title */
+.m-title {
+  font-size: 3rem;
+  color: #8B0000;
+  letter-spacing: 2px;
+  margin-bottom: 0px;
+  text-transform: uppercase;
+}
+
+/* Sub text */
+.m-sub {
+  font-size: 1.2rem;
+  color: #a67c52;
+  margin-bottom: 0px;
+  font-style: italic;
+}
+
+/* Date */
+.m-date {
+  font-size: 1.8rem;
+  color: #5a3e1b;
+  margin-bottom: 0px;
+}
+
+/* Time highlight */
+.muhurtham .time {
+  font-size: 2.5rem;
+  color: #4b4004;
+  font-weight: bold;
+
+}
+
+.m-layer {
+  will-change: transform;
+}
+
+/* Divider line */
+.m-divider {
+  width: 80px;
+  height: 2px;
+  background: linear-gradient(to right, transparent, gold, transparent);
+  margin: 0px auto;
+}
+
+/* Bottom note */
+.m-note {
+  font-size: 1.1rem;
+  color: #6b4c2a;
+  margin-top: 10px;
+}
+
+/* Animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* INITIAL STATE */
+.reveal {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all 1s ease;
+}
+
+/* WHEN VISIBLE */
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* VENUE FULL SCREEN */
+.venue-section {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  padding: 0; /* 🔥 important */
+}
+
+/* COMMON LAYER */
+/* MATCH MUHURTHAM EXACTLY */
+.v-layer {
+
+  inset: 0;
+
+  background-position: center center; /* 🔥 force exact center */
+  background-repeat: no-repeat;
+
+}
+
+/* MAIN BACKGROUND (Temple Image) */
+.v-layer1 {
+  position: absolute;
+  inset: 0;
+
+  background: url("assests/background3.png") no-repeat center/cover;
+  z-index: 1;
+}
+
+/* OPTIONAL DECOR */
+.v-layer2 {
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background: url("assests/bananaleaves.png") no-repeat bottom center;
+  background-size: contain;
+
+  z-index: 2;
+}
+
+/* TEMPLE IMAGE LAYER (like hero god image) */
+.v-layer3 {
+    margin-bottom: 50%;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background: url("assests/templeimg.png") no-repeat center top;
+  background-size: contain;
+
+  z-index: 3;
+}
+
+
+/* CONTENT */
+.venue-content {
+  position: absolute;
+  bottom: 140px;   /* ✅ push text to bottom */
+  width: 100%;
+  z-index: 5;
+  text-align: center;
+  color: #5a3e1b;
+}
+/* TITLE STYLE */
+.venue-content h2 {
+  font-size: 3rem;
+  color: #8B0000;
+}
+
+@media (max-width: 768px) {
+  .v-layer1 {
+    background-position: 42% center; /* 🔥 MAGIC FIX */
+  }
+}
+.temple-img {
+  position: absolute;
+  top: -60px; /* 🔥 move image upward */
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  z-index: 2;
+}
+
+.temple-img img {
+  width: 480px;   /* 🔥 control size here */
+  height: auto;   /* ✅ keeps 9:16 ratio PERFECT */
+}
+
+.banana-img {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  z-index: 3;
+}
+
+.banana-img img {
+  width: 100%;
+  max-width: 500px;
+}
+
+.temple-img,
+.banana-img {
+  will-change: transform;
+}
+
+.temple-img,
+.banana-img,
+.venue-content {
+  will-change: transform;
+transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (max-width: 380px) and (max-height: 700px) {
+
+  /* TEMPLE IMAGE FIX */
+  .v-layer3 {
+    
+    margin-bottom: 0;              /* ❌ remove old push */
+    height: 100%;
+    background-position: center 20%;  /* push slightly down */
+    background-size: contain;
+  }
+
+  /* BANANA LEAVES FIX */
+  .v-layer2 {
+    height: 60%;
+    background-position: bottom center;
+  }
+
+  /* TEXT POSITION FIX */
+  .venue-content {
+    bottom: 40px;   /* move text slightly up */
+    padding: 0 10px;
+  }
+
+  .venue-content h2 {
+    font-size: 2.2rem;
+  }
+
+  .venue-content p {
+    font-size: 1rem;
+  }
+
+}
+
+/* EVENTS FULL SECTION */
+.events-section {
+  position: relative;
+   min-height: auto;   /* ✅ remove full screen height */
+  padding: 50px 15px; /* ✅ slightly reduce spacing */
+  overflow: hidden;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+@media (max-width: 576px) {
+  .events-section {
+    align-items: flex-start;  /* ✅ push content from top */
+    padding-top: 40px;
+    padding-bottom: 40px;
+ 
+  }
+
+  .events-content {
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 400px) {
+  .event-card {
+    min-height: 180px;
+    padding: 12px;
+  }
+
+  .event-card h3 {
+  margin: 5px 0;
+}
+
+.event-card .date {
+  font-size: 0.85rem;
+  margin: 4px 0;
+  color: #8B0000;
+}
+
+.event-card p {
+  margin: 5px 0 0;
+}
+
+  .e-title {
+    font-size: 2.2rem;
+  }
+}
+
+/* LAYERS */
+.e-layer {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  pointer-events: none;
+}
+
+.e-layer1 {
+  background: url("assests/background2.png") no-repeat center/cover;
+  z-index: 1;
+}
+
+
+/* CONTENT */
+.events-content {
+  position: relative;
+  z-index: 5;
+  text-align: center;
+  max-width: 800px;
+  margin: auto;
+}
+
+/* TITLE */
+.e-title {
+  font-size: 3rem;
+  color: #8B0000;
+  margin-bottom: 30px;
+}
+
+/* GRID */
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 0 20px;   /* ✅ reduced */
+  max-width: 500px;
+  margin: auto;
+}
+
+@media (max-width: 576px) {
+  .events-grid {
+    padding: 0 10px;   /* ✅ VERY IMPORTANT */
+    gap: 12px;
+  }
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  .events-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+/* Mobile */
+@media (max-width: 576px) {
+  .events-grid {
+    grid-template-columns: repeat(2, 1fr); /* ✅ keep 2x2 */
+    gap: 15px;
+    padding: 0 15px;
+  }
+}
+
+@media (max-width: 576px) {
+  .event-card {
+    padding: 20px 15px;
+    min-height: 140px;
+  }
+
+  .event-card h3 {
+    font-size: 1rem;
+  }
+
+  .event-card p {
+    font-size: 0.8rem;
+  }
+
+  .event-card .icon {
+    font-size: 1.5rem;
+  }
+}
+
+.event-card .icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+/* CARD DESIGN */
+.event-card {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(212, 175, 55, 0.5);
+  border-radius: 12px;
+
+  padding: 18px 15px;   /* ✅ reduced */
+  min-height: 120px;    /* ✅ smaller */
+  
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  aspect-ratio: auto;   /* ✅ remove square */
+}
+
+@media (max-width: 576px) {
+  .event-card {
+    padding: 12px;
+    min-height: 100px;
+  }
+
+  .event-card h3 {
+    font-size: 0.9rem;
+  }
+
+  .event-card p {
+    font-size: 0.7rem;
+  }
+
+  .event-card .icon {
+    font-size: 1.3rem;
+  }
+}
+
+.events-grid {
+  gap: 12px;   /* reduce space between cards */
+}
+
+.event-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+@media (max-width: 576px) {
+  .event-card {
+    aspect-ratio: 1 / 1;
+    padding: 15px;
+  }
+
+  .event-card h3 {
+    font-size: 0.95rem;
+  }
+
+  .event-card p {
+    font-size: 0.75rem;
+  }
+}
+
+/* ICON */
+.event-card .icon {
+  margin-bottom: 10px;
+}
+
+@media (max-width: 576px) {
+  .event-card {
+    min-height: 160px;  /* 🔥 balanced for mobile */
+    padding: 15px 10px;
+  }
+
+  .event-card p {
+    font-size: 0.75rem;
+  }
+
+  .event-card .date {
+    font-size: 0.75rem;
+  }
+}
+
+.event-card .icon img {
+  width: 55px;
+  height: 55px;
+  padding: 10px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.8);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.event-card .icon img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+
+  /* 🔥 IMPORTANT */
+  display: block;
+}
+
+/* HOVER EFFECT */
+.event-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* TEXT */
+.event-card h3 {
+  color: #8B0000;
+  margin-bottom: 10px;
+}
+
+.event-card p {
+  font-size: 0.95rem;
+}
+
+
+/* CAROUSEL SECTION */
+.carousel {
+  position: relative;
+  max-width: 400px; /* 🔥 narrow for portrait feel */
+  margin: auto;
+  overflow: hidden;
+  width: 100%;              /* ✅ important for mobile */
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  aspect-ratio: 9 / 16;   /* 🔥 KEY CHANGE */
+  touch-action: pan-y; /* 🔥 allows horizontal swipe properly */
+}
+
+/* TRACK */
+.carousel-track {
+  display: flex;
+  transition: transform 0.6s ease-in-out;
+}
+
+/* IMAGE */
+.carousel-track img {
+  width: 100%;
+  height: 100%;        /* 🔥 fill container */
+  flex-shrink: 0;
+  object-fit: cover;   /* keeps crop premium */
+}
+
+/* GOLD OVERLAY */
+.carousel::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.5), transparent);
+  pointer-events: none;
+}
+
+/* BUTTONS */
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255,255,255,0.3);
+  border: none;
+  font-size: 2rem;
+  padding: 10px 15px;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.carousel-btn:hover {
+  background: rgba(255,255,255,0.6);
+}
+
+.prev {
+  left: 10px;
+}
+
+.next {
+  right: 10px;
+}
+
+/* DOTS */
+.carousel-dots {
+  position: absolute;
+  bottom: 15px;
+  width: 100%;
+  text-align: center;
+}
+
+.carousel-dots span {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  background: #fff;
+  margin: 0 5px;
+  border-radius: 50%;
+  opacity: 0.5;
+  cursor: pointer;
+}
+
+.carousel-dots .active {
+  opacity: 1;
+  background: gold;
+}
+
+footer {
+  position: relative;
+  background: linear-gradient(135deg, #5c0a0a, #8B0000);
+  color: white;
+  text-align: center;
+  padding: 20px 20px;
+  overflow: hidden;
+}
+
+/* 🌿 decorative overlay */
+footer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-size: contain;
+  opacity: 0.15;
+  pointer-events: none;
+}
+
+/* content */
+.footer-content {
+  position: relative;
+  z-index: 2;
+}
+
+/* top message */
+.footer-line {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+  letter-spacing: 0.5px;
+  opacity: 0.9;
+}
+
+/* divider */
+.footer-divider {
+  width: 120px;
+  height: 2px;
+  margin: 25px auto;
+  background: linear-gradient(to right, transparent, gold, transparent);
+}
+
+/* with love */
+.footer-love {
+  font-size: 1rem;
+  margin-bottom: 8px;
+  opacity: 0.8;
+  font-style: italic;
+}
+
+/* names */
+.footer-names {
+  font-size: 2.5rem;
+  letter-spacing: 4px;
+  color: #f5d28c;
+  font-weight: 700;
+  margin: 10px 0;
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.4);
+}
+
+/* small glow animation */
+.footer-names {
+  animation: glow 3s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 5px rgba(255, 215, 0, 0.3);
+  }
+  to {
+    text-shadow: 0 0 20px rgba(255, 215, 0, 0.7);
+  }
+}
+
+
+/* COUNTDOWN SECTION */
+.countdown-section {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #fff5e1, #fdf1dc);
+  text-align: center;
+}
+
+/* BOX */
+.countdown-box {
+  max-width: 600px;
+  margin: auto;
+  padding: 40px 20px;
+
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(212, 175, 55, 0.6);
+  border-radius: 20px;
+
+  box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+}
+
+/* TITLE */
+.countdown-title {
+  font-size: 2.5rem;
+  color: #8B0000;
+  margin-bottom: 30px;
+}
+
+/* WRAPPER */
+.countdown-wrapper {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+/* TIME BOX */
+.time-box {
+  flex: 1;
+  padding: 15px;
+
+  border-radius: 12px;
+  background: rgba(255,255,255,0.8);
+
+  border: 1px solid gold;
+}
+
+/* NUMBERS */
+.time-box span {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #5a3e1b;
+}
+
+/* LABEL */
+.time-box p {
+  font-size: 0.9rem;
+  margin-top: 5px;
+}
+
+/* MOBILE */
+@media (max-width: 576px) {
+  .countdown-wrapper {
+    flex-wrap: wrap;
+  }
+
+  .time-box {
+    width: 48%;
+  }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<section class="hero">
+
+  <!-- SAME AS BACKGROUND -->
+  <div class="layer layer1"></div>
+  <div class="layer layer2"></div>
+<div class="layer layer3"></div>
+  <!-- TEXT -->
+  <div class="hero-text">
+    <h1>Ram & Sita</h1>
+    <p>We invite you to celebrate our wedding</p>
+  </div>
+
+</section>
+
+<!-- DATE & TIME -->
+
+<section class="muhurtham">
+
+  <!-- Layers -->
+  <div class="m-layer m-layer1"></div> <!-- background2 -->
+  <div class="m-layer m-layer2"></div> <!-- banana leaves -->
+  <div class="m-layer m-layer3"></div> <!-- god image -->
+
+<!-- MUHURTHAM CONTENT -->
+<div class="muhurtham-content reveal">
+  <h2 class="m-title">Muhurtham</h2>
+
+  <p class="m-sub">With divine blessings</p>
+
+  <p class="m-date">15 August 2026</p>
+
+  <p class="time">6:45 AM</p>
+
+  <div class="m-divider"></div>
+
+  <p class="m-note">We request your gracious presence to bless the couple</p>
+</div>
+
+</section>
+
+
+
+<!-- EVENTS -->
+
+<!-- EVENTS -->
+<section class="events-section">
+
+  <!-- Background Layers -->
+  <div class="e-layer e-layer1"></div>
+  <div class="e-layer e-layer2"></div>
+
+  <!-- Content -->
+  <div class="events-content reveal">
+    <h2 class="e-title">Wedding Events</h2>
+
+    <div class="events-grid">
+
+      <div class="event-card">
+  <div class="icon">
+    <img src="assests/haldiicon.png" alt="Haldi">
+  </div>
+  <h3>Haldi</h3>
+  <span class="date">22-5-2027</span>
+  <p>8:00 pm</p>
+</div>
+
+<div class="event-card">
+  <div class="icon">
+    <img src="assests/mehandiicon.png" alt="Mehendi">
+  </div>
+  <h3>Mehendi</h3>
+  <span class="date">22-5-2027</span>
+  <p>9:00 AM</p>
+</div>
+
+<div class="event-card">
+  <div class="icon">
+    <img src="assests/muhurtham.png" alt="Muhurtham">
+  </div>
+  <h3>Muhurtham</h3>
+  <span class="date">23-5-2027</span>
+  <p>5:00 PM</p>
+</div>
+
+<div class="event-card">
+  <div class="icon">
+    <img src="assests/receptionicon.png" alt="Reception">
+  </div>
+  <h3>Reception</h3>
+  <span class="date">24-5-2027</span>
+  <p>11:00 AM</p>
+</div>
+    </div>
+  </div>
+
+</section>
+
+<!-- VENUE -->
+
+<section class="venue-section">
+
+  <div class="v-layer v-layer1"></div>
+<div class="banana-img">
+  <img src="assests/bananaleaves.png">
+</div>
+
+  <!-- ✅ NEW TEMPLE LAYER -->
+<div class="temple-img">
+  <img src="assests/templeimg.png" alt="Temple">
+</div>
+
+  <div class="venue-content reveal">
+    <h2>Venue</h2>
+    <p>Sri Venkateswara Temple</p>
+    <p>Andhra Pradesh, India</p>
+  </div>
+
+</section>
+
+
+<!-- GALLERY -->
+
+<section class="gallery-section">
+  <h2 class="gallery-title reveal">Our Moments</h2>
+
+  <div class="carousel reveal">
+
+    <div class="carousel-track">
+     <img src="assests/hinducouple1.png">
+<img src="assests/hinducouple2.png">
+<img src="assests/hinucouple3.png">
+<img src="assests/hinducouple4.png">
+    </div>
+
+
+
+    <!-- Dots -->
+    <div class="carousel-dots"></div>
+
+  </div>
+</section>
+
+<!-- COUNTDOWN PREMIUM -->
+<section class="countdown-section">
+
+  <div class="countdown-box reveal">
+    <h2 class="countdown-title">Our New Beginning Starts In</h2>
+
+    <div class="countdown-wrapper">
+      <div class="time-box">
+        <span id="days">00</span>
+        <p>Days</p>
+      </div>
+
+      <div class="time-box">
+        <span id="hours">00</span>
+        <p>Hours</p>
+      </div>
+
+      <div class="time-box">
+        <span id="minutes">00</span>
+        <p>Minutes</p>
+      </div>
+
+      <div class="time-box">
+        <span id="seconds">00</span>
+        <p>Seconds</p>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="footer-content">
+    <p class="footer-line">
+      We can’t wait to celebrate this beautiful day with you ❤️
+    </p>
+
+    <div class="footer-divider"></div>
+
+    <p class="footer-love">With Love,</p>
+
+    <h2 class="footer-names">Ram & Sita</h2>
+  </div>
+</footer>
+
+<!-- COUNTDOWN SCRIPT -->
+
+<script>
+const weddingDate = new Date("Aug 15, 2026 06:45:00").getTime();
+
+const timer = setInterval(function () {
+  const now = new Date().getTime();
+  const distance = weddingDate - now;
+
+  const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+  const hours = Math.floor((distance / (1000 * 60 * 60)) % 24);
+  const minutes = Math.floor((distance / (1000 * 60)) % 60);
+  const seconds = Math.floor((distance / 1000) % 60);
+
+  document.getElementById("days").innerText = days;
+  document.getElementById("hours").innerText = hours;
+  document.getElementById("minutes").innerText = minutes;
+  document.getElementById("seconds").innerText = seconds;
+
+  if (distance < 0) {
+    clearInterval(timer);
+    document.querySelector(".countdown-wrapper").innerHTML = "Wedding Started!";
+  }
+}, 1000);
+
+window.addEventListener("load", () => {
+  document.querySelector(".hero").classList.add("loaded");
+
+  // ✅ delay parallax so hero animation can finish
+  setTimeout(() => {
+    smoothParallax();
+  }, 800);
+});
+
+let scrollY = 0;
+
+window.addEventListener("scroll", () => {
+  scrollY = window.scrollY;
+});
+
+function smoothParallax() {
+
+  // HERO
+  document.querySelector(".layer1").style.transform =
+    `translateY(${scrollY * 0.2}px)`;
+
+  document.querySelector(".layer2").style.transform =
+    `translateY(${scrollY * 0.4}px)`;
+
+  document.querySelector(".layer3").style.transform =
+    `translateY(${scrollY * 0.6}px)`;
+
+  document.querySelector(".hero-text").style.transform =
+    `translateY(${scrollY * 0.3}px)`;
+
+
+  // MUHURTHAM (🔥 smoother now)
+const muhurtham = document.querySelector(".muhurtham");
+const mTop = muhurtham.offsetTop;
+const mDistance = scrollY - mTop;
+
+if (mDistance > -500 && mDistance < window.innerHeight + 500) {
+
+  // background slow (depth)
+  document.querySelector(".m-layer1").style.transform =
+    `translateY(${mDistance * 0.05}px)`;
+
+  // god image medium
+ document.querySelector(".m-layer2").style.transform =
+  `translateY(${mDistance * 0.35}px)`;
+
+  // banana leaves faster (front layer)
+  document.querySelector(".m-layer3").style.transform =
+    `translateY(${mDistance * 0.3}px)`;
+
+  // text slight movement
+  document.querySelector(".muhurtham-content").style.transform =
+    `translateY(${mDistance * 0.08}px)`;
+}
+
+
+  // VENUE
+  const venue = document.querySelector(".venue-section");
+  const venueTop = venue.offsetTop;
+  const distance = scrollY - venueTop;
+
+  if (distance > -500 && distance < window.innerHeight + 500) {
+
+    document.querySelector(".banana-img").style.transform =
+      `translateY(${distance * -0.1}px)`;
+
+    document.querySelector(".temple-img").style.transform =
+      `translateY(${distance * 0.2}px)`;
+
+    document.querySelector(".venue-content").style.transform =
+      `translateY(${distance * 0.12}px)`;
+  }
+
+  requestAnimationFrame(smoothParallax);
+}
+
+// EVENTS PARALLAX
+const events = document.querySelector(".events-section");
+const eTop = events.offsetTop;
+const eDistance = scrollY - eTop;
+
+if (eDistance > -500 && eDistance < window.innerHeight + 500) {
+
+  document.querySelector(".e-layer1").style.transform =
+    `translateY(${eDistance * 0.05}px)`;
+
+  document.querySelector(".e-layer2").style.transform =
+    `translateY(${eDistance * 0.2}px)`;
+
+  document.querySelector(".events-content").style.transform =
+    `translateY(${eDistance * 0.1}px)`;
+}
+
+
+const reveals = document.querySelectorAll(".reveal");
+
+function revealOnScroll() {
+  const windowHeight = window.innerHeight;
+
+  reveals.forEach(el => {
+    const elementTop = el.getBoundingClientRect().top;
+
+    if (elementTop < windowHeight - 100) {
+      el.classList.add("active");
+    }
+  });
+}
+
+window.addEventListener("scroll", revealOnScroll);
+
+// CAROUSEL
+const track = document.querySelector('.carousel-track');
+const slides = document.querySelectorAll('.carousel-track img');
+const dotsContainer = document.querySelector('.carousel-dots');
+
+let index = 0;
+
+// CREATE DOTS
+slides.forEach((_, i) => {
+  const dot = document.createElement('span');
+  if (i === 0) dot.classList.add('active');
+  dotsContainer.appendChild(dot);
+
+  dot.addEventListener('click', () => {
+    index = i;
+    updateCarousel();
+  });
+});
+
+const dots = document.querySelectorAll('.carousel-dots span');
+
+// UPDATE FUNCTION
+function updateCarousel() {
+  track.style.transform = `translateX(-${index * 100}%)`;
+
+  dots.forEach(dot => dot.classList.remove('active'));
+  dots[index].classList.add('active');
+}
+
+
+// AUTO SLIDE (🔥 premium feel)
+setInterval(() => {
+  index = (index + 1) % slides.length;
+  updateCarousel();
+}, 2500);
+
+let startX = 0;
+let endX = 0;
+
+const carousel = document.querySelector('.carousel');
+
+// TOUCH START
+carousel.addEventListener('touchstart', (e) => {
+  startX = e.touches[0].clientX;
+});
+
+// TOUCH MOVE
+carousel.addEventListener('touchmove', (e) => {
+  endX = e.touches[0].clientX;
+});
+
+// TOUCH END
+carousel.addEventListener('touchend', () => {
+  let diff = startX - endX;
+
+  if (Math.abs(diff) > 50) { // minimum swipe distance
+
+    if (diff > 0) {
+      // 👉 swipe left (next)
+      index = (index + 1) % slides.length;
+    } else {
+      // 👉 swipe right (prev)
+      index = (index - 1 + slides.length) % slides.length;
+    }
+
+    updateCarousel();
+  }
+});
+
+
+
+
+</script>
+
+</body>
+</html>
